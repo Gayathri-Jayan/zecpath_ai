@@ -2,9 +2,11 @@
 
 ## Overview
 
-Zecpath AI is an AI-powered recruitment platform that automates the complete hiring workflow using Artificial Intelligence and Natural Language Processing.
+Zecpath AI is an AI-powered recruitment platform designed to streamline the end-to-end hiring workflow using Artificial Intelligence, Natural Language Processing, and modular evaluation pipelines.
 
-The system is designed to assist recruiters by screening resumes, conducting AI-driven interviews, evaluating communication and behavioral skills, assessing logical reasoning, and generating recruiter-ready hiring reports.
+The system assists recruiters by screening resumes, conducting AI-driven interviews, evaluating technical, communication, and behavioral skills, assessing candidate performance, and generating structured hiring recommendations and recruiter-ready reports.
+
+It integrates multiple AI components into a unified candidate evaluation system, supporting explainable scoring, cross-round aggregation, security, monitoring, and performance optimization.
 
 ---
 
@@ -25,7 +27,7 @@ The system is designed to assist recruiters by screening resumes, conducting AI-
 - Speech-to-text pipeline
 - Answer understanding engine
 - Intent classification
-- Confidence & sentiment analysis
+- Confidence and sentiment analysis
 - Screening score generation
 - Edge-case handling
 - Error recovery
@@ -40,6 +42,15 @@ The system is designed to assist recruiters by screening resumes, conducting AI-
 - Interview state tracking
 - Decision tree logic
 
+### Technical Interview AI
+- Technical interview question framework
+- Role-based question mapping
+- Difficulty-level management
+- Question hierarchy
+- Answer depth analysis
+- Technical scoring rubric
+- Technical evaluation reports
+
 ### Communication Evaluation
 - Fluency analysis
 - Grammar evaluation
@@ -50,54 +61,118 @@ The system is designed to assist recruiters by screening resumes, conducting AI-
 - Communication score normalization
 
 ### Behavioral Analysis
-- Confidence detection
+- Confidence signal analysis
 - Stress indicator analysis
 - Hesitation detection
 - Repeated word detection
 - Contradiction detection
 - Sentiment analysis
-- Behavioral confidence scoring
+- Behavioral scoring
 
-### Aptitude Evaluation
-- Logical reasoning assessment
-- Situational judgment evaluation
-- Problem-solving analysis
-- Scenario-based scoring
-- Decision quality evaluation
+### Integrity & Compliance
+- Integrity signal analysis
+- Malpractice detection framework
+- Risk flag generation
+- Alert management
+- Candidate consent management
+- Data retention policies
+- Fairness and ethics checks
 
-### HR Interview Evaluation
-- HR interview scoring engine
-- Explainable score breakdown
-- Weight configuration
-- Candidate HR report generation
-- Interview summary generation
+### Machine Test AI
+- Machine-test framework
+- Task evaluation
+- Execution tracking
+- Time-based scoring
+- Practical performance assessment
+- Machine-test score generation
+
+### Cross-Round Aggregation
+- Unified candidate score generation
+- Score normalization
+- Configurable evaluation weightage
+- Hiring-fit calculation
+- Cross-round score aggregation
+- Explainable scoring and transparency
+
+### Final Recommendation AI
+- Automated hiring recommendation
+- Selected / Hold / Rejected classification
+- Decision confidence scoring
+- Explainable decision output
+- Risk-aware decision support
+- Unified candidate evaluation
+
+### Reporting System
+- Candidate profile generation
+- HR interview reports
+- Candidate evaluation summaries
+- Strength and weakness identification
+- Risk summaries
 - Recruiter-friendly recommendations
+- Structured report export
+
+### Performance & Optimization
+- Score optimization
+- Consistency checking
+- Batch processing
+- Caching
+- Inference optimization
+- Memory optimization
+- Load balancing
+- Scalability planning
+
+### Security & Monitoring
+- Role-based access control
+- Consent management
+- Secure storage framework
+- Audit logging
+- System monitoring
+- Performance metrics
+- Alert generation
+- Error handling and validation
 
 ### End-to-End Simulation
 - Multiple candidate simulations
-- AI vs Manual evaluation comparison
+- Full hiring pipeline simulation
+- AI vs. manual evaluation comparison
 - Hiring recommendation generation
-- Accuracy evaluation
-- System testing framework
+- Performance analysis
+- System validation and testing
 
 ---
 
-# Project Structure
+## Project Structure
 
-```
+```text
 ZECPATH_AI/
 │
-├── api/                          # FastAPI endpoints
-├── ats_engine/                   # ATS resume screening engine
-├── data/                         # Resumes, transcripts, JSON outputs
-├── interview_ai/                 # HR Interview AI modules
-├── logs/                         # System logs
-├── parsers/                      # Resume parsing utilities
-├── resume_section_classifier/    # Resume section detection
-├── scoring/                      # Scoring engines
-├── screening_ai/                 # AI screening system
-├── tests/                        # Unit tests
-├── utils/                        # Helper utilities
+├── ai_core/                       # Core AI decision and scoring modules
+├── api/                           # API configuration and schemas
+├── ats_engine/                    # ATS resume screening engine
+├── data/                          # Resumes, datasets and JSON outputs
+├── future/                        # Future AI feature prototypes
+├── innovation/                    # AI innovation and feature proposals
+├── integration/                   # API integration and authentication
+├── interview_ai/                  # Interview AI system
+│   ├── aggregation_ai/             # Cross-round score aggregation
+│   ├── ai_core/                    # Decision and recommendation AI
+│   ├── behavioral_ai/              # Behavioral analysis
+│   ├── integrity_ai/               # Integrity and risk analysis
+│   ├── machine_test_ai/            # Machine-test evaluation
+│   └── technical_interview/        # Technical interview evaluation
+│
+├── logs/                          # System logs
+├── monitoring/                    # Monitoring and observability
+├── parsers/                       # Resume parsing utilities
+├── performance/                   # Performance and scalability
+├── reporting/                     # Candidate report generation
+├── resume_section_classifier/     # Resume section detection
+├── scoring/                       # Scoring engines
+├── screening_ai/                  # AI screening system
+├── security/                      # Security and governance
+├── simulation/                    # Full-system simulations
+├── tests/                         # Unit and integration tests
+├── utils/                         # Helper utilities
 │
 ├── main.py
 ├── main_jd.py
@@ -107,28 +182,32 @@ ZECPATH_AI/
 
 ---
 
-# Technology Stack
+## Technology Stack
 
 - Python 3.10+
 - FastAPI
 - JSON
 - Regular Expressions
-- NLP (Rule-Based)
-- Speech-to-Text Pipeline
-- AI Interview Logic
+- Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+- Speech-to-Text Processing
+- Rule-Based AI Logic
+- Modular Scoring Pipelines
 - Git & GitHub
+- Pytest
 
 ---
 
-# Modules Implemented
+## Modules Implemented
 
-## Resume Processing
+### Resume Processing
 - Resume Parsing
 - Resume Cleaning
 - Skill Extraction
 - Section Classification
 
-## ATS Engine
+### ATS Engine
 - ATS Score Engine
 - Ranking Engine
 - Eligibility Engine
@@ -136,72 +215,97 @@ ZECPATH_AI/
 - Semantic Matching
 - Role Detection
 
-## AI Screening
+### AI Screening
 - Question Dataset
 - Conversation Flow
 - Intent Classification
 - Confidence Analysis
 - Sentiment Analysis
 - Screening Scoring
-- Edge Case Handling
+- Edge-Case Handling
 
-## HR Interview AI
+### HR Interview AI
 - Question Bank
 - Adaptive Questioning
 - Follow-up Engine
 - Interview Flow
 - State Tracking
+- HR Scoring Engine
 
-## Candidate Evaluation
+### Technical & Machine Evaluation
+- Technical Interview Framework
+- Answer Depth Analysis
+- Technical Scoring
+- Machine-Test Framework
+- Task Evaluation
+- Execution Tracking
+- Time-Based Scoring
+
+### Candidate Evaluation
 - Communication Scoring
-- Behavioral Signals
-- Confidence Analysis
+- Behavioral Analysis
+- Integrity Risk Analysis
 - Aptitude Evaluation
-- HR Interview Scoring
+- Cross-Round Aggregation
+- Decision Confidence
+- Final Recommendation
 
-## Reporting
-- HR Score Report
+### Reporting & System Intelligence
+- Candidate Profile Generation
+- HR Score Reports
 - Interview Summary Generator
 - Candidate Recommendation
 - Recruiter Summary
+- Explainable Evaluation
+- Full Pipeline Simulation
+
+### Security & System Optimization
+- Access Control
+- Consent Management
+- Audit Logging
+- Error Handling
+- Performance Monitoring
+- Batch Processing
+- Caching and Optimization
+- Scalability Planning
 
 ---
 
-# Installation
+## Installation
 
-Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/Gayathri-Jayan/zecpath_ai.git
 ```
 
-Go into the project
+### Go into the project directory
 
 ```bash
 cd zecpath_ai
 ```
 
-Create a virtual environment
+### Create a virtual environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate the virtual environment
+### Activate the virtual environment
 
-### Windows
+**Windows**
 
 ```bash
 venv\Scripts\activate
 ```
 
-### Linux / macOS
+**Linux / macOS**
 
 ```bash
 source venv/bin/activate
 ```
 
-Install dependencies
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -209,52 +313,56 @@ pip install -r requirements.txt
 
 ---
 
-# Running the Project
+## Running the Project
 
-Run the main application
+### Run the main application
 
 ```bash
 python main.py
 ```
 
-Run Job Description parser
+### Run the Job Description parser
 
 ```bash
 python main_jd.py
 ```
 
+*Run these commands from the project root if the corresponding files and dependencies are available.*
+
 ---
 
-# Running Tests
+## Running Tests
 
-Run all tests
+### Run all tests
 
 ```bash
 pytest
 ```
 
-Run an individual test
+### Run an individual test
 
 ```bash
-python -m tests.test_screening_system
+python -m pytest tests/test_hr_scoring.py
 ```
 
-Example:
+### Run selected test modules
 
 ```bash
-python -m tests.test_hr_scoring
-python -m tests.test_hr_simulation
-python -m tests.test_interview_summary
+python -m pytest tests/test_aggregation.py
+python -m pytest tests/test_decision.py
+python -m pytest tests/test_machine_test.py
+python -m pytest tests/test_security.py
+python -m pytest tests/test_full_pipeline.py
 ```
 
 ---
 
-# Current Project Status
+## Current Project Status
 
-**Completed (Days 1–40)**
+**Completed Development – Days 1–70**
 
 - Resume Parsing Engine
-- ATS Engine
+- ATS Resume Screening
 - AI Screening System
 - Speech-to-Text Processing
 - Communication Evaluation
@@ -262,34 +370,47 @@ python -m tests.test_interview_summary
 - HR Interview AI
 - Adaptive Follow-up Logic
 - Aptitude Evaluation
-- Interview Summary Generator
-- HR Interview Simulation
+- Technical Interview Framework
+- Machine Test Evaluation
+- Integrity Analysis
+- Cross-Round Aggregation
+- Final Recommendation AI
+- Candidate Report Generation
+- Performance Optimization
+- Security & AI Governance
+- API Integration Planning
+- Monitoring & Observability
+- End-to-End System Simulation
+- Documentation & Developer Handover
+- Final Demo and Validation Preparation
 
 ---
 
-# Future Roadmap
+## Future Roadmap
 
-- Technical Interview AI
-- Coding Assessment Engine
-- AI Proctoring
+- Advanced LLM-powered Answer Evaluation
 - Video Interview Analysis
-- LLM-powered Answer Evaluation
-- Recruiter Dashboard
+- Emotion Detection Research
+- AI-Based Candidate Coaching
+- Advanced Predictive Hiring Analytics
+- Recruiter Analytics Dashboard
 - Candidate Portal
-- Deployment on Cloud
+- Real-Time Interview Feedback
+- Cloud Deployment
+- Advanced Fairness and Bias Evaluation
 
 ---
 
-# Author
+## Author
 
 **Gayathri Jayan**
 
-B.Tech Computer Science Engineering
+B.Tech – Computer Science Engineering
 
-AI | Python | NLP | Recruitment Automation
+AI | Machine Learning | Python | NLP | Deep Learning | Recruitment Automation
 
 ---
 
-# License
+## License
 
 This project is developed for educational and research purposes.
