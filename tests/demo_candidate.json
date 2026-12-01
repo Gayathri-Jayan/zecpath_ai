@@ -1,0 +1,16 @@
+{
+    "candidate_id":"C101",
+    "name":"Demo Candidate",
+    "role":"Python Developer",
+    "experience":"2 Years",
+    "answers":[
+        {
+            "question":"Tell me about yourself.",
+            "answer":"I have worked on Python, Django and REST APIs."
+        },
+        {
+            "question":"Describe a challenging project.",
+            "answer":"I built scalable backend services using Django."
+        }
+    ]
+}
